@@ -4,7 +4,7 @@ Plateforme d'optimisation de la gestion de trésorerie simple et intuitif
 
 > 🥈 **2ᵉ prix** du concours « Partage ton projet » de la Confédération des élèves, étudiants et stagiaires africains au Maroc (CESAM), section Tanger.
 
-**[Accéder à la démo en ligne]([LIEN_DE_LA_DEMO](https://cashoptim-lassine.streamlit.app/))** ·
+**[Accéder à la démo en ligne](https://cashoptim-lassine.streamlit.app/)** ·
 
 ![Aperçu de CashOptim](CashOptim.png)
 
