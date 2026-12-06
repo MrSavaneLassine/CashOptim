@@ -1,0 +1,29 @@
+#  REQUIREMENTS - Optimisation de Gestion de Trésorerie
+# Interface graphique streamlit
+
+# Machine Learning & Statistiques (Module 1 - Régression Ridge)
+scikit-learn
+numpy
+scipy
+
+# Manipulation des données
+pandas
+openpyxl          # Lecture/écriture fichiers Excel
+xlrd              # Lecture anciens fichiers Excel (.xls)
+
+# Visualisation
+matplotlib
+plotly            # Graphiques interactifs (frontière efficiente Markowitz)
+seaborn           # Graphiques statistiques
+
+# Finance quantitative (Modules 6 & 7 - Markowitz & MEDAF)
+yfinance          # Téléchargement données boursières réelles
+
+# Optimisation (Module 5 - Simplex)
+scipy             # contient linprog pour la programmation linéaire
+
+# Recherche opérationnelle (Modules 2, 3 - TOPSIS & Modi)
+pulp              # Résolution problèmes de programmation linéaire
+
+# Utilitaires
+Pillow            # Traitement images (logos dans l'interface)
